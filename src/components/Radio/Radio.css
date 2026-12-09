@@ -1,0 +1,5 @@
+.eff-radio-group { border: 0; padding: 0; margin: 0; min-width: 0; }
+.eff-radio-group__legend { padding: 0; margin-bottom: var(--eff-spacing-8); font: var(--eff-text-style-label-medium); color: var(--eff-text-primary); }
+.eff-radio-group__items { display: flex; flex-direction: column; gap: var(--eff-spacing-8); }
+.eff-radio-group--horizontal .eff-radio-group__items { flex-direction: row; gap: var(--eff-spacing-16); }
+.eff-radio-group:disabled .eff-radio-group__legend { color: var(--eff-text-disabled); }

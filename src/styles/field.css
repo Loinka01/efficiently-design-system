@@ -1,0 +1,30 @@
+/* Shared by TextField, Select, Textarea. Figma: Input / Input: Select / Text area (Field frame). */
+.eff-field { display: inline-flex; flex-direction: column; gap: var(--eff-spacing-4); width: 280px; max-width: 100%; }
+.eff-field--block { width: 100%; }
+.eff-field__box { position: relative; display: flex; align-items: center; gap: var(--eff-spacing-8); padding: 0 var(--eff-spacing-12); background: var(--eff-form-bg); border-radius: var(--eff-radius-sm); box-shadow: inset 0 0 0 0 transparent; transition: background-color var(--eff-motion-duration-fast) var(--eff-motion-easing-standard), box-shadow var(--eff-motion-duration-fast) var(--eff-motion-easing-standard); cursor: text; }
+.eff-field__box:hover { background: var(--eff-form-bg-hover); box-shadow: inset 0 0 0 var(--eff-border-width-default) var(--eff-border-focus); }
+.eff-field__box:focus-within { background: var(--eff-form-bg); box-shadow: inset 0 0 0 var(--eff-border-width-focus) var(--eff-border-focus); }
+.eff-field__content { display: flex; align-items: center; gap: var(--eff-spacing-4); flex: 1; min-width: 0; }
+.eff-field__label { font: var(--eff-text-style-caption); color: var(--eff-form-label); white-space: nowrap; }
+.eff-field__control { flex: 1; min-width: 0; border: 0; padding: 0; margin: 0; background: transparent; color: var(--eff-form-value); font: var(--eff-text-style-body-medium); outline: none; }
+.eff-field__control::placeholder { color: var(--eff-form-placeholder); }
+.eff-field__suffix { font: var(--eff-text-style-body-medium); color: var(--eff-text-secondary); }
+.eff-field__icon { display: inline-flex; width: var(--eff-size-icon-md); height: var(--eff-size-icon-md); color: var(--eff-icon-secondary); flex: none; }
+.eff-field__helper { font: var(--eff-text-style-body-small); color: var(--eff-text-tertiary); }
+
+.eff-field--large .eff-field__box { height: 46px; }
+.eff-field--large .eff-field__content { flex-direction: column; align-items: stretch; gap: 0; }
+.eff-field--medium .eff-field__box { height: var(--eff-size-control-md); }
+.eff-field--small .eff-field__box { height: var(--eff-size-control-sm); }
+.eff-field--small .eff-field__control, .eff-field--small .eff-field__suffix { font: var(--eff-text-style-body-small); }
+
+.eff-field--error .eff-field__box, .eff-field--error .eff-field__box:hover, .eff-field--error .eff-field__box:focus-within { background: var(--eff-status-danger-subtle); box-shadow: inset 0 0 0 var(--eff-border-width-focus) var(--eff-border-danger); }
+.eff-field--error .eff-field__label, .eff-field--error .eff-field__helper { color: var(--eff-text-danger); }
+
+.eff-field--disabled .eff-field__box, .eff-field--disabled .eff-field__box:hover { background: var(--eff-form-bg-disabled); box-shadow: none; cursor: not-allowed; }
+.eff-field--disabled .eff-field__label, .eff-field--disabled .eff-field__control, .eff-field--disabled .eff-field__suffix { color: var(--eff-text-disabled); cursor: not-allowed; }
+.eff-field--disabled .eff-field__icon { color: var(--eff-icon-disabled); }
+
+/* Contrast fixes (WCAG 1.4.3). Figma tokens to update: Dark form/label on form/bg = 3.2:1; Dark text/danger on status/danger/subtle = 4.3:1. */
+[data-theme='dark'] .eff-field__label, [data-theme='dark'] .eff-textarea__label { color: var(--eff-text-secondary); }
+.eff-field--error .eff-field__label, .eff-field--error .eff-textarea__label, [data-theme='dark'] .eff-field--error .eff-field__label { color: var(--eff-status-danger-on-subtle); }

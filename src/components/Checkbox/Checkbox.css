@@ -1,0 +1,21 @@
+/* Shared by Checkbox and Radio. */
+.eff-check { position: relative; display: inline-flex; align-items: center; gap: var(--eff-spacing-8); min-height: 20px; font: var(--eff-text-style-body-medium); color: var(--eff-text-primary); cursor: pointer; }
+.eff-check__input { position: absolute; opacity: 0; width: 16px; height: 16px; margin: 0; left: 0; top: 50%; transform: translateY(-50%); cursor: inherit; }
+.eff-check__box { position: relative; display: inline-flex; align-items: center; justify-content: center; flex: none; width: 16px; height: 16px; box-sizing: border-box; border-radius: var(--eff-radius-xs); background: var(--eff-surface-default); box-shadow: inset 0 0 0 1.5px var(--eff-border-strong); color: var(--eff-neutral-on-fill); transition: background-color var(--eff-motion-duration-fast) var(--eff-motion-easing-standard), box-shadow var(--eff-motion-duration-fast) var(--eff-motion-easing-standard); }
+.eff-check__mark { width: 14px; height: 14px; opacity: 0; }
+.eff-check__dash { position: absolute; width: 8px; height: 2px; background: currentColor; opacity: 0; }
+.eff-check:hover .eff-check__box { box-shadow: inset 0 0 0 2px var(--eff-border-strong); }
+.eff-check__input:checked + .eff-check__box, .eff-check__input:indeterminate + .eff-check__box { background: var(--eff-neutral-fill); box-shadow: none; }
+.eff-check:hover .eff-check__input:checked + .eff-check__box, .eff-check:hover .eff-check__input:indeterminate + .eff-check__box { background: var(--eff-neutral-fill-hover); }
+.eff-check__input:checked + .eff-check__box .eff-check__mark { opacity: 1; }
+.eff-check__input:indeterminate + .eff-check__box .eff-check__mark { opacity: 0; }
+.eff-check__input:indeterminate + .eff-check__box .eff-check__dash { opacity: 1; }
+.eff-check__input:focus-visible + .eff-check__box { outline: var(--eff-border-width-focus) solid var(--eff-border-focus); outline-offset: 2px; }
+.eff-check--disabled { color: var(--eff-text-disabled); cursor: not-allowed; }
+.eff-check--disabled .eff-check__box, .eff-check--disabled:hover .eff-check__box { background: var(--eff-surface-disabled); box-shadow: inset 0 0 0 1.5px var(--eff-border-default); }
+.eff-check--disabled .eff-check__input:checked + .eff-check__box, .eff-check--disabled .eff-check__input:indeterminate + .eff-check__box { background: var(--eff-status-neutral-fill); box-shadow: none; }
+
+/* Radio: same anatomy, round box and a dot. */
+.eff-check--radio .eff-check__box { border-radius: var(--eff-radius-full); }
+.eff-check--radio .eff-check__dot { width: 6px; height: 6px; border-radius: var(--eff-radius-full); background: currentColor; opacity: 0; }
+.eff-check--radio .eff-check__input:checked + .eff-check__box .eff-check__dot { opacity: 1; }

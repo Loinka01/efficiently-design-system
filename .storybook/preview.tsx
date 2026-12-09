@@ -9,7 +9,7 @@ const preview: Preview = {
   decorators: [
     (Story, ctx) => {
       document.documentElement.dataset.theme = ctx.globals.theme;
-      return <div data-theme={ctx.globals.theme} style={{ padding: 24, background: 'var(--eff-bg-page)', color: 'var(--eff-text-primary)' }}><Story /></div>;
+      return <div data-theme={ctx.globals.theme} style={{ padding: 24, background: 'var(--eff-surface-default)', minHeight: '100vh', boxSizing: 'border-box', color: 'var(--eff-text-primary)' }}><Story /></div>;
     },
   ],
   parameters: { layout: 'fullscreen', controls: { expanded: true } },

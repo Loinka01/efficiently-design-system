@@ -1,0 +1,14 @@
+.eff-dialog { padding: 0; border: 0; border-radius: var(--eff-radius-md); background: var(--eff-surface-default); color: var(--eff-text-primary); box-shadow: var(--eff-elevation-modal); max-width: calc(100vw - 32px); max-height: calc(100vh - 32px); }
+.eff-dialog::backdrop { background: var(--eff-overlay-scrim); }
+.eff-dialog--small { width: 400px; }
+.eff-dialog--medium { width: 560px; }
+.eff-dialog--large { width: 720px; }
+.eff-dialog__header { display: flex; align-items: flex-start; gap: var(--eff-spacing-12); padding: var(--eff-spacing-24) var(--eff-spacing-24) var(--eff-spacing-8); }
+.eff-dialog__titles { flex: 1; display: flex; flex-direction: column; gap: var(--eff-spacing-4); }
+.eff-dialog__title { margin: 0; font: var(--eff-text-style-heading-h1); }
+.eff-dialog__subtitle { margin: 0; font: var(--eff-text-style-body-medium); color: var(--eff-text-secondary); }
+.eff-dialog__close { display: inline-flex; padding: 0; width: 24px; height: 24px; border: 0; border-radius: var(--eff-radius-sm); background: none; color: var(--eff-icon-secondary); cursor: pointer; }
+.eff-dialog__close:hover { background: var(--eff-state-hover); color: var(--eff-icon-primary); }
+.eff-dialog__close svg { width: 100%; height: 100%; }
+.eff-dialog__body { padding: var(--eff-spacing-16) var(--eff-spacing-24); font: var(--eff-text-style-body-medium); }
+.eff-dialog__footer { display: flex; justify-content: flex-end; gap: var(--eff-spacing-8); padding: var(--eff-spacing-8) var(--eff-spacing-24) var(--eff-spacing-24); }

@@ -1,0 +1,11 @@
+.eff-avatar { display: inline-flex; align-items: center; justify-content: center; flex: none; box-sizing: border-box; border-radius: 50%; overflow: hidden; object-fit: cover; user-select: none; }
+.eff-avatar--small { width: 24px; height: 24px; font: var(--eff-text-style-label-small); }
+.eff-avatar--medium { width: 32px; height: 32px; font: var(--eff-text-style-label-medium); }
+.eff-avatar--large { width: 40px; height: 40px; font: var(--eff-text-style-label-large); }
+.eff-avatar--initials { background: var(--eff-accent-subtle); color: var(--eff-accent-on-subtle); }
+.eff-avatar--count { background: var(--eff-state-pressed); color: var(--eff-text-primary); }
+.eff-avatar--external { background: var(--eff-surface-default); color: var(--eff-text-secondary); box-shadow: inset 0 0 0 1px var(--eff-border-strong); }
+.eff-avatar-group { display: inline-flex; }
+.eff-avatar-group > .eff-avatar { box-shadow: 0 0 0 2px var(--eff-surface-default); }
+.eff-avatar-group > .eff-avatar--external { box-shadow: 0 0 0 2px var(--eff-surface-default), inset 0 0 0 1px var(--eff-border-strong); }
+.eff-avatar-group > .eff-avatar + .eff-avatar { margin-left: -6px; }

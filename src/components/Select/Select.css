@@ -1,0 +1,4 @@
+.eff-select .eff-field__box { cursor: pointer; }
+.eff-select__control { appearance: none; cursor: pointer; text-overflow: ellipsis; }
+.eff-select__control option { color: var(--eff-text-primary); background: var(--eff-surface-default); }
+.eff-select .eff-field__icon { pointer-events: none; }

@@ -1,0 +1,8 @@
+.eff-textarea { width: 320px; }
+.eff-textarea__label { font: var(--eff-text-style-body-small); color: var(--eff-form-label); }
+.eff-textarea__box { align-items: stretch; padding: var(--eff-spacing-8) var(--eff-spacing-12); }
+.eff-textarea__control { resize: vertical; min-height: 80px; }
+.eff-textarea__footer { display: flex; gap: var(--eff-spacing-8); justify-content: space-between; }
+.eff-textarea__counter { font: var(--eff-text-style-body-small); color: var(--eff-text-tertiary); white-space: nowrap; }
+.eff-field--error .eff-textarea__label { color: var(--eff-text-danger); }
+.eff-field--disabled .eff-textarea__label { color: var(--eff-text-disabled); }
