@@ -5,7 +5,7 @@ const meta = {
   title: 'Components/Button - Action',
   component: Button,
   args: { children: 'Button', type: 'primary', size: 'medium' },
-  parameters: { docs: { description: { component: 'Figma: Components → Button - Action (Type × Size × State). Spec: Ready.' } } },
+  parameters: { a11y: { test: 'error' }, docs: { description: { component: 'Figma: Components → Button - Action (Type × Size × State). Spec: Ready. [Open the spec in Figma](https://www.figma.com/design/YgpJGfmvmgaCQTvgkOYha9/efficiently-Design-System?node-id=149-185).' } } },
 } satisfies Meta<typeof Button>;
 export default meta;
 type Story = StoryObj<typeof meta>;
