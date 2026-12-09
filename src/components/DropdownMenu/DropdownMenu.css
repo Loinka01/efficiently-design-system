@@ -1,0 +1,20 @@
+.eff-menu-anchor { position: relative; display: inline-flex; }
+.eff-menu-trigger { display: inline-flex; align-items: center; gap: var(--eff-spacing-4); height: var(--eff-size-control-md); padding: 0 var(--eff-spacing-8) 0 var(--eff-spacing-12); border: 0; border-radius: var(--eff-radius-sm); background: var(--eff-surface-default); box-shadow: inset 0 0 0 1px var(--eff-border-control); color: var(--eff-text-primary); font: var(--eff-text-style-label-large); cursor: pointer; }
+.eff-menu-trigger:hover, .eff-menu-trigger[aria-expanded='true'] { background: var(--eff-state-hover); }
+.eff-menu { position: absolute; top: calc(100% + 4px); z-index: 20; width: 220px; padding: var(--eff-spacing-4) 0; border-radius: var(--eff-radius-sm); background: var(--eff-surface-raised); box-shadow: var(--eff-elevation-menu); }
+.eff-menu[hidden] { display: none; }
+.eff-menu--start { left: 0; }
+.eff-menu--end { right: 0; }
+.eff-menu__item { display: flex; align-items: center; gap: var(--eff-spacing-8); width: 100%; height: 32px; padding: 0 var(--eff-spacing-12); border: 0; background: none; color: var(--eff-text-primary); font: var(--eff-text-style-body-medium); text-align: left; cursor: pointer; }
+.eff-menu__item:hover, .eff-menu__item:focus-visible { background: var(--eff-state-hover); outline: none; }
+.eff-menu__item:focus-visible { box-shadow: inset 0 0 0 2px var(--eff-border-focus); }
+.eff-menu__item--selected { background: var(--eff-state-selected); }
+.eff-menu__item--danger { color: var(--eff-text-danger); }
+.eff-menu__item[aria-disabled] { color: var(--eff-text-disabled); cursor: not-allowed; background: none; }
+.eff-menu__icon { flex: none; color: var(--eff-icon-secondary); }
+.eff-menu__item--danger .eff-menu__icon { color: var(--eff-icon-danger); }
+.eff-menu__label { flex: 1; }
+.eff-menu__check { flex: none; color: var(--eff-icon-accent); }
+
+/* Contrast fix (WCAG 1.4.3): Dark text/danger on surface/raised is 4.4:1. */
+[data-theme='dark'] .eff-menu__item--danger { color: var(--eff-status-danger-on-subtle); }

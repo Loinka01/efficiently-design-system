@@ -1,0 +1,11 @@
+.eff-navlist { width: 264px; }
+.eff-navlist ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: var(--eff-spacing-2); }
+.eff-navlist__item { display: flex; align-items: center; gap: var(--eff-spacing-12); height: 40px; padding: 0 var(--eff-spacing-12); border-radius: var(--eff-radius-sm); color: var(--eff-text-primary); font: var(--eff-text-style-body-medium); text-decoration: none; }
+.eff-navlist__item:hover { background: var(--eff-state-hover); }
+.eff-navlist__item--selected, .eff-navlist__item--selected:hover { background: var(--eff-state-selected); color: var(--eff-accent-on-subtle); font: var(--eff-text-style-label-large); }
+.eff-navlist__item[aria-disabled] { color: var(--eff-text-disabled); cursor: not-allowed; background: none; }
+.eff-navlist__icon { flex: none; color: var(--eff-icon-secondary); }
+.eff-navlist__item--selected .eff-navlist__icon { color: var(--eff-accent-on-subtle); }
+.eff-navlist__item[aria-disabled] .eff-navlist__icon { color: var(--eff-icon-disabled); }
+.eff-navlist__label { flex: 1; }
+.eff-navlist__meta { font: var(--eff-text-style-body-small); color: var(--eff-text-tertiary); }
