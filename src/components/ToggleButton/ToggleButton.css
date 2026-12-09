@@ -1,0 +1,7 @@
+.eff-toggle-button { display: inline-flex; align-items: center; gap: var(--eff-spacing-8); height: var(--eff-size-control-sm); padding: 2px var(--eff-spacing-8); border: 0; border-radius: var(--eff-radius-sm); box-shadow: inset 0 0 0 1px var(--eff-border-accent); background: transparent; color: var(--eff-text-link); font: var(--eff-text-style-label-medium); cursor: pointer; }
+.eff-toggle-button:hover { background: var(--eff-surface-sunken); }
+.eff-toggle-button__track { position: relative; width: 24px; height: 12px; border-radius: 6px; background: var(--eff-state-pressed); box-shadow: inset 0 0 0 1px var(--eff-border-strong); transition: background-color var(--eff-motion-duration-fast) var(--eff-motion-easing-standard); }
+.eff-toggle-button__thumb { position: absolute; top: 2px; left: 2px; width: 8px; height: 8px; border-radius: 50%; background: var(--eff-surface-default); transition: transform var(--eff-motion-duration-base) var(--eff-motion-easing-standard); }
+.eff-toggle-button[aria-checked='true'] .eff-toggle-button__track { background: var(--eff-accent-fill); box-shadow: none; }
+.eff-toggle-button[aria-checked='true'] .eff-toggle-button__thumb { transform: translateX(12px); background: var(--eff-text-on-accent); }
+.eff-toggle-button:disabled { color: var(--eff-text-disabled); box-shadow: inset 0 0 0 1px var(--eff-border-default); cursor: not-allowed; background: none; }
