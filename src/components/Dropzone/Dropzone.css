@@ -1,0 +1,18 @@
+.eff-dropzone { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--eff-spacing-8); box-sizing: border-box; border: 1px dashed var(--eff-border-strong); border-radius: var(--eff-radius-sm); background: var(--eff-surface-sunken); text-align: center; transition: background-color var(--eff-motion-duration-fast) var(--eff-motion-easing-standard), border-color var(--eff-motion-duration-fast) var(--eff-motion-easing-standard); }
+.eff-dropzone--large { width: 100%; max-width: 320px; min-height: 160px; padding: var(--eff-spacing-24); }
+.eff-dropzone--compact { width: 100%; max-width: 360px; min-height: 72px; padding: var(--eff-spacing-12); }
+.eff-dropzone--active { background: var(--eff-accent-subtle); border-color: var(--eff-border-focus); }
+.eff-dropzone--error { background: var(--eff-status-danger-subtle); border-color: var(--eff-border-danger); }
+.eff-dropzone--preview { padding: 0; border-style: solid; border-color: var(--eff-border-subtle); background: var(--eff-surface-default); overflow: hidden; }
+.eff-dropzone__art { color: var(--eff-icon-accent); }
+.eff-dropzone__art--error { color: var(--eff-icon-danger); }
+.eff-dropzone__text { margin: 0; font: var(--eff-text-style-body-small); color: var(--eff-text-secondary); }
+.eff-dropzone--compact .eff-dropzone__text { display: flex; flex-direction: column; align-items: center; gap: var(--eff-spacing-4); }
+.eff-dropzone--compact .eff-dropzone__text { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+.eff-dropzone--compact .eff-dropzone__icon { flex-basis: 100%; height: 16px; color: var(--eff-icon-secondary); transform: rotate(180deg); }
+.eff-dropzone--error .eff-dropzone__text { color: var(--eff-status-danger-on-subtle); }
+.eff-dropzone__hint { margin: 0; font: var(--eff-text-style-caption); color: var(--eff-text-tertiary); }
+.eff-dropzone__link { padding: 0; border: 0; background: none; color: var(--eff-text-link); font: inherit; font-weight: var(--eff-font-weight-semibold); cursor: pointer; border-radius: var(--eff-radius-xs); }
+.eff-dropzone--error .eff-dropzone__link { color: var(--eff-status-danger-on-subtle); text-decoration: underline; } /* Contrast fix: text/link is 4.1:1 on dark danger-subtle */
+.eff-dropzone__link:hover { text-decoration: underline; }
+.eff-dropzone__preview { width: 100%; height: 100%; max-height: 200px; object-fit: cover; }

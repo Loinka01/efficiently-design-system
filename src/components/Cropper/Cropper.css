@@ -1,0 +1,12 @@
+.eff-cropper { position: relative; overflow: hidden; border-radius: var(--eff-radius-sm); background: var(--eff-surface-sunken); user-select: none; touch-action: none; }
+.eff-cropper__img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.eff-cropper__frame { position: absolute; box-sizing: border-box; border: 1px solid var(--eff-color-white-0); box-shadow: 0 0 0 9999px var(--eff-overlay-scrim); cursor: move; }
+.eff-cropper__frame:focus-visible { outline: var(--eff-border-width-focus) solid var(--eff-border-focus); outline-offset: 0; }
+.eff-cropper__grid { position: absolute; inset: 0; pointer-events: none; background:
+  linear-gradient(to right, transparent calc(33.33% - .5px), var(--eff-color-white-alpha-16) calc(33.33% - .5px), var(--eff-color-white-alpha-16) calc(33.33% + .5px), transparent calc(33.33% + .5px), transparent calc(66.66% - .5px), var(--eff-color-white-alpha-16) calc(66.66% - .5px), var(--eff-color-white-alpha-16) calc(66.66% + .5px), transparent calc(66.66% + .5px)),
+  linear-gradient(to bottom, transparent calc(33.33% - .5px), var(--eff-color-white-alpha-16) calc(33.33% - .5px), var(--eff-color-white-alpha-16) calc(33.33% + .5px), transparent calc(33.33% + .5px), transparent calc(66.66% - .5px), var(--eff-color-white-alpha-16) calc(66.66% - .5px), var(--eff-color-white-alpha-16) calc(66.66% + .5px), transparent calc(66.66% + .5px)); }
+.eff-cropper__handle { position: absolute; width: 14px; height: 14px; border-color: var(--eff-color-white-0); border-style: solid; border-width: 0; }
+.eff-cropper__handle--nw { top: -3px; left: -3px; border-top-width: 3px; border-left-width: 3px; cursor: nwse-resize; }
+.eff-cropper__handle--ne { top: -3px; right: -3px; border-top-width: 3px; border-right-width: 3px; cursor: nesw-resize; }
+.eff-cropper__handle--sw { bottom: -3px; left: -3px; border-bottom-width: 3px; border-left-width: 3px; cursor: nesw-resize; }
+.eff-cropper__handle--se { bottom: -3px; right: -3px; border-bottom-width: 3px; border-right-width: 3px; cursor: nwse-resize; }
