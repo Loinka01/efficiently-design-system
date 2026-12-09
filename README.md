@@ -9,7 +9,7 @@ Design tokens and React components for the **efficiently** design system, synced
 | Tokens (W3C DTCG) | `tokens/*.json`: primitives, color.light / color.dark, dimension, typography, text-styles, elevation |
 | Built tokens (Style Dictionary 5) | `build/css/tokens.css` (`:root`), `build/css/tokens.dark.css` (`[data-theme="dark"]`), `build/js`, `build/json` |
 | Components | `src/components`: Button - Action, Pagination, Progress Bar, Spinner |
-| Docs | Storybook: `npm run storybook` |
+| Docs | Storybook: https://loinka01.github.io/efficiently-design-system/ (deployed from `main`), locally `npm run storybook` |
 
 ## Use
 
