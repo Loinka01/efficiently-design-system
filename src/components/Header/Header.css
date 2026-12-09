@@ -10,7 +10,7 @@
 .eff-header__end { display: flex; align-items: center; gap: var(--eff-spacing-12); }
 .eff-header__help { display: inline-flex; align-items: center; gap: var(--eff-spacing-2); height: 22px; padding: 2px var(--eff-spacing-8); border: 0; border-radius: var(--eff-radius-xs); box-shadow: inset 0 0 0 1px var(--eff-border-on-chrome); background: none; color: var(--eff-text-on-chrome); font: var(--eff-text-style-body-small); cursor: pointer; }
 .eff-header__edition { padding: var(--eff-spacing-4) var(--eff-spacing-8); border-radius: var(--eff-radius-xs); background: var(--eff-surface-chrome-hover); box-shadow: inset 0 0 0 1px var(--eff-border-on-chrome); font: var(--eff-text-style-label-medium); }
-.eff-header__account { width: 24px; height: 24px; padding: 0; border: 0; border-radius: var(--eff-radius-xs); background: var(--eff-avatar-user); box-shadow: inset 0 0 0 1px var(--eff-border-inverse); color: var(--eff-color-black-500); /* contrast fix: white on avatar/user is 2.2:1 */ font: var(--eff-text-style-label-small); cursor: pointer; }
+.eff-header__account { width: 24px; height: 24px; padding: 0; border: 0; border-radius: var(--eff-radius-xs); background: var(--eff-avatar-user); box-shadow: inset 0 0 0 1px var(--eff-border-inverse); color: var(--eff-text-on-avatar-user); font: var(--eff-text-style-label-small); cursor: pointer; }
 .eff-header button:hover { filter: brightness(1.15); }
 .eff-header :focus-visible, .eff-subheader :focus-visible { outline-color: var(--eff-text-on-chrome); }
 .eff-subheader { gap: var(--eff-spacing-8); height: 40px; padding-right: var(--eff-spacing-24); }

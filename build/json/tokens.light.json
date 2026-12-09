@@ -547,7 +547,9 @@
     "on-placeholder": "#222426",
     "hint": "#999a9b",
     "muted": "#828282",
-    "mention": "#0b73ea"
+    "mention": "#0b73ea",
+    "link-on-inverse": "#5ca1f1",
+    "on-avatar-user": "#222426"
   },
   "icon": {
     "primary": "#222426",
@@ -588,37 +590,44 @@
     "danger": {
       "fill": "#d41e21",
       "subtle": "#fcf0f0",
-      "on-subtle": "#d41e21"
+      "on-subtle": "#d41e21",
+      "on-fill": "#ffffff"
     },
     "warning": {
       "fill": "#f67a0e",
       "subtle": "#fef4eb",
-      "on-subtle": "#b15706"
+      "on-subtle": "#b15706",
+      "on-fill": "#000000"
     },
     "success": {
       "fill": "#00ad5f",
       "subtle": "#e7fff4",
-      "on-subtle": "#007e46"
+      "on-subtle": "#007e46",
+      "on-fill": "#000000"
     },
     "info": {
       "fill": "#5b5fda",
       "subtle": "#e8e9fa",
-      "on-subtle": "#5b5fda"
+      "on-subtle": "#1f2288",
+      "on-fill": "#ffffff"
     },
     "highlight": {
       "fill": "#ffce3c",
       "subtle": "#fcfbf0",
-      "on-subtle": "#7d7739"
+      "on-subtle": "#605b2c",
+      "on-fill": "#000000"
     },
     "bidding": {
       "fill": "#cf5f95",
       "subtle": "#fcf0f6",
-      "on-subtle": "#a24a74"
+      "on-subtle": "#a24a74",
+      "on-fill": "#000000"
     },
     "neutral": {
       "fill": "#828282",
       "subtle": "#f1f1f1",
-      "on-subtle": "#646464"
+      "on-subtle": "#646464",
+      "on-fill": "#000000"
     },
     "unread": "#e46868",
     "online": "#6ecf5f"
