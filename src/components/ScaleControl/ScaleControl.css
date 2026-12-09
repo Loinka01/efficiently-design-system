@@ -1,0 +1,7 @@
+.eff-scale .eff-menu-trigger { height: var(--eff-size-control-sm); padding: 0 var(--eff-spacing-8); gap: var(--eff-spacing-6); }
+.eff-scale--empty .eff-menu-trigger { background: var(--eff-color-vivid-orange-700); color: var(--eff-text-on-accent); box-shadow: none; font: var(--eff-text-style-label-medium); font-weight: var(--eff-font-weight-bold); }
+.eff-scale--empty .eff-menu-trigger:hover, .eff-scale--empty .eff-menu-trigger[aria-expanded='true'] { background: var(--eff-color-vivid-orange-800); }
+.eff-scale--set .eff-menu-trigger { background: var(--eff-surface-sunken); box-shadow: inset 0 0 0 1px var(--eff-border-default); font: var(--eff-text-style-body-medium); }
+.eff-scale--set .eff-menu-trigger:hover, .eff-scale--set .eff-menu-trigger[aria-expanded='true'] { background: var(--eff-state-pressed); }
+.eff-scale__dot { width: 12px; height: 12px; border-radius: 50%; background: var(--eff-color-pink-400); flex: none; }
+.eff-scale__label { color: var(--eff-text-secondary); }

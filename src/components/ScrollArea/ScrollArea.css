@@ -1,0 +1,9 @@
+.eff-scroll { overflow: auto; box-sizing: border-box; scrollbar-color: var(--eff-border-strong) transparent; border-radius: var(--eff-radius-sm); }
+.eff-scroll--4, .eff-scroll--6 { scrollbar-width: thin; }
+.eff-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+.eff-scroll--4::-webkit-scrollbar { width: 4px; height: 4px; }
+.eff-scroll--8::-webkit-scrollbar { width: 8px; height: 8px; }
+.eff-scroll::-webkit-scrollbar-track { background: transparent; }
+.eff-scroll::-webkit-scrollbar-thumb { background: var(--eff-border-strong); border-radius: var(--eff-radius-full); }
+.eff-scroll::-webkit-scrollbar-thumb:hover { background: var(--eff-icon-secondary); }
+.eff-scroll:focus-visible { outline: var(--eff-border-width-focus) solid var(--eff-border-focus); outline-offset: 2px; }
