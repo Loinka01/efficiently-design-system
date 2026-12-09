@@ -1,0 +1,9 @@
+.eff-card { display: flex; flex-direction: column; align-items: stretch; gap: var(--eff-spacing-8); width: 152px; box-sizing: border-box; padding: var(--eff-spacing-8); border: 0; border-radius: var(--eff-radius-md); background: var(--eff-surface-default); box-shadow: inset 0 0 0 1px var(--eff-border-subtle); color: var(--eff-text-primary); text-align: left; font: inherit; }
+.eff-card--interactive { cursor: pointer; transition: box-shadow var(--eff-motion-duration-fast) var(--eff-motion-easing-standard), background-color var(--eff-motion-duration-fast) var(--eff-motion-easing-standard); }
+.eff-card--interactive:hover { box-shadow: inset 0 0 0 1px var(--eff-border-strong), var(--eff-elevation-card); }
+.eff-card--selected, .eff-card--selected:hover { background: var(--eff-state-selected); box-shadow: inset 0 0 0 2px var(--eff-border-focus); }
+.eff-card__thumb { display: block; height: 120px; border-radius: var(--eff-radius-md); box-shadow: inset 0 0 0 1px var(--eff-border-subtle); background: linear-gradient(135deg, var(--eff-surface-sunken), var(--eff-state-pressed)); overflow: hidden; }
+.eff-card__thumb img { width: 100%; height: 100%; object-fit: cover; }
+.eff-card__title { font: var(--eff-text-style-label-medium); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 32px; }
+.eff-card__meta { font: var(--eff-text-style-body-small); color: var(--eff-text-secondary); }
+.eff-card__price { font: var(--eff-text-style-label-medium); }

@@ -1,0 +1,6 @@
+.eff-link { display: inline-flex; align-items: center; gap: var(--eff-spacing-4); color: var(--eff-text-link); font: var(--eff-text-style-label-large); text-decoration: none; border-radius: var(--eff-radius-xs); cursor: pointer; }
+.eff-link--small { font: var(--eff-text-style-label-medium); }
+.eff-link:hover span:not(.eff-visually-hidden) { text-decoration: underline; }
+.eff-link--subtle { color: var(--eff-text-primary); text-decoration: underline; text-decoration-color: var(--eff-border-strong); }
+.eff-link--subtle:hover { color: var(--eff-text-link); }
+.eff-link__icon { flex: none; }

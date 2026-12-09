@@ -1,0 +1,8 @@
+.eff-skeleton { display: block; background: var(--eff-state-hover); border-radius: var(--eff-radius-xs); animation: eff-skeleton-pulse 1.4s var(--eff-motion-easing-standard) infinite; }
+.eff-skeleton--text { width: 180px; height: 10px; }
+.eff-skeleton--title { width: 220px; height: 16px; }
+.eff-skeleton--circle { width: 32px; height: 32px; border-radius: 50%; flex: none; }
+.eff-skeleton--image { width: 134px; height: 120px; border-radius: var(--eff-radius-md); }
+.eff-skeleton-row { display: flex; align-items: center; gap: var(--eff-spacing-12); width: 320px; height: 48px; }
+.eff-skeleton-row__lines { display: flex; flex-direction: column; gap: 6px; }
+@keyframes eff-skeleton-pulse { 50% { opacity: .5; } }

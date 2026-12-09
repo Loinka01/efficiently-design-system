@@ -1,0 +1,15 @@
+.eff-snackbar { display: flex; align-items: center; gap: var(--eff-spacing-12); width: 400px; max-width: calc(100vw - 32px); box-sizing: border-box; min-height: 36px; padding: var(--eff-spacing-8) var(--eff-spacing-8) var(--eff-spacing-8) var(--eff-spacing-16); border-radius: var(--eff-radius-sm); background: var(--eff-surface-inverse); color: var(--eff-text-inverse); box-shadow: var(--eff-elevation-menu); font: var(--eff-text-style-body-medium); }
+.eff-snackbar__icon { flex: none; }
+.eff-snackbar--info .eff-snackbar__icon { color: var(--eff-icon-inverse); }
+.eff-snackbar--success .eff-snackbar__icon { color: var(--eff-status-success-fill); }
+.eff-snackbar--warning .eff-snackbar__icon { color: var(--eff-status-warning-fill); }
+.eff-snackbar--error .eff-snackbar__icon { color: var(--eff-status-danger-fill); }
+.eff-snackbar__message { flex: 1; }
+.eff-snackbar__action { border: 0; padding: 0 var(--eff-spacing-4); background: none; font: var(--eff-text-style-label-large); text-transform: uppercase; color: var(--eff-icon-accent); cursor: pointer; border-radius: var(--eff-radius-xs); }
+.eff-snackbar__close { display: inline-flex; border: 0; padding: 0; background: none; color: var(--eff-icon-inverse); cursor: pointer; border-radius: var(--eff-radius-xs); }
+.eff-snackbar button:hover { opacity: .8; }
+.eff-snackbar button:focus-visible { outline-color: var(--eff-border-inverse); }
+
+/* Contrast fix (WCAG 1.4.3): Figma icon/accent on surface/inverse is 3.5:1 (Light) and 2.7:1 (Dark). Until Figma gets an accent-on-inverse token: */
+.eff-snackbar__action { color: var(--eff-color-blue-300); }
+[data-theme='dark'] .eff-snackbar__action { color: var(--eff-color-blue-600); }
