@@ -1,0 +1,8 @@
+.eff-number__input { -moz-appearance: textfield; }
+.eff-number__input::-webkit-inner-spin-button, .eff-number__input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+.eff-number__unit { font: var(--eff-text-style-caption); color: var(--eff-text-secondary); }
+.eff-number__controls { display: flex; flex-direction: column; flex: none; }
+.eff-number__controls button { display: inline-flex; padding: 0 2px; border: 0; background: none; color: var(--eff-icon-secondary); cursor: pointer; border-radius: var(--eff-radius-xs); }
+.eff-number__controls button:hover:not(:disabled) { color: var(--eff-icon-primary); background: var(--eff-state-hover); }
+.eff-number__controls button:disabled { color: var(--eff-icon-disabled); cursor: not-allowed; }
+.eff-field--small .eff-number__controls button svg { width: 10px; height: 10px; }

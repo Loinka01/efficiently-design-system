@@ -8,7 +8,7 @@ Design tokens and React components for the **efficiently** design system, synced
 | Figma variables export | `figma/variables.json` |
 | Tokens (W3C DTCG) | `tokens/*.json`: primitives, color.light / color.dark, dimension, typography, text-styles, elevation |
 | Built tokens (Style Dictionary 5) | `build/css/tokens.css` (`:root`), `build/css/tokens.dark.css` (`[data-theme="dark"]`), `build/js`, `build/json` |
-| Components | `src/components`: Button, Input, Select, Text area, Checkbox, Radio, Toggle, Label, Counter label, Pill, Avatar, Tooltip, Dialog, Tabs, Snackbar, Search field, Breadcrumbs, Link, Card, Skeleton, Dropdown Menu, Blankslate, Nav list, Pagination, Progress Bar, Spinner |
+| Components | `src/components`: Button, Input, Select, Text area, Checkbox, Radio, Toggle, Label, Counter label, Pill, Avatar, Tooltip, Dialog, Tabs, Snackbar, Search field, Breadcrumbs, Link, Card, Skeleton, Dropdown Menu, Blankslate, Nav list, Button - Icon, Button - Toggle, Button - Group, Input Number, Stepper, Slider, Header, Sidebar, Fly-In, Data table, Pagination, Progress Bar, Spinner |
 | Docs | Storybook: https://loinka01.github.io/efficiently-design-system/ (deployed from `main`), locally `npm run storybook` |
 
 ## Use
@@ -64,5 +64,15 @@ Components use semantic tokens only. Exceptions are the contrast fixes marked in
 | `DropdownMenu` | Components → Dropdown Menu | Menu item State, Icon |
 | `EmptyState` | Components → Blankslate (Empty state) | Type, Action |
 | `NavList` | Components → Nav list (Nav item) | State, Icon, Meta |
+| `IconButton` | Components → Button - Icon | Type, Size, Selected, Disabled, Loading |
+| `ToggleButton` | Components → Button - Toggle | Checked, Hover, Focused |
+| `ButtonGroup` | Components → Button - Group (Button group item) | Position, State |
+| `NumberInput` | Components → Input: Number | Size, State, Measurement |
+| `Stepper` | Components → Input: Stepper | Value, min/max |
+| `Slider` | Components → Input: Slider | Value, Starting Point, Disabled |
+| `AppHeader`, `ProjectSubheader`, `Logo` | Components → Header | Header link State |
+| `Sidebar` | Components → Sidebar | Theme, Paddings |
+| `FlyIn` | Components → Fly-In (Right Fly-in) | Title, Close, Footer |
+| `DataTable` | Components → Data table (Table cell) | Type, State; sort, selection |
 
 Each component page in Figma has a spec (12 blocks: usage, anatomy, properties, states, tokens, a11y, themes, changelog).

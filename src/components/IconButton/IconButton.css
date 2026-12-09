@@ -1,0 +1,9 @@
+.eff-icon-button { display: inline-flex; align-items: center; justify-content: center; flex: none; padding: 0; border: 0; border-radius: var(--eff-radius-sm); background: transparent; color: var(--eff-icon-secondary); cursor: pointer; transition: background-color var(--eff-motion-duration-fast) var(--eff-motion-easing-standard); }
+.eff-icon-button:hover { background: var(--eff-state-hover); color: var(--eff-icon-primary); }
+.eff-icon-button:active { background: var(--eff-state-pressed); }
+.eff-icon-button--outline { box-shadow: inset 0 0 0 1px var(--eff-border-control); background: var(--eff-surface-default); }
+.eff-icon-button--primary { background: var(--eff-accent-fill); color: var(--eff-text-on-accent); }
+.eff-icon-button--primary:hover { background: var(--eff-accent-fill-hover); color: var(--eff-text-on-accent); }
+.eff-icon-button--selected, .eff-icon-button--selected:hover { background: var(--eff-state-selected); color: var(--eff-accent-on-subtle); }
+.eff-icon-button:disabled { background: transparent; color: var(--eff-icon-disabled); box-shadow: none; cursor: not-allowed; }
+.eff-icon-button--primary:disabled { background: var(--eff-surface-disabled); }
