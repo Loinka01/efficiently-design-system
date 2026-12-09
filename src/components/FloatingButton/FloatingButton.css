@@ -1,0 +1,8 @@
+.eff-fab { display: inline-flex; align-items: center; justify-content: center; gap: var(--eff-spacing-8); width: 40px; height: 40px; padding: 0; border: 0; border-radius: var(--eff-radius-full); background: var(--eff-accent-fill); color: var(--eff-text-on-accent); box-shadow: var(--eff-elevation-menu); font: var(--eff-text-style-label-large); cursor: pointer; transition: background-color var(--eff-motion-duration-fast) var(--eff-motion-easing-standard); }
+.eff-fab--medium { width: 32px; height: 32px; }
+.eff-fab--medium svg { width: 20px; height: 20px; }
+.eff-fab--extended { width: auto; padding: 0 var(--eff-spacing-16) 0 var(--eff-spacing-12); }
+.eff-fab:hover { background: var(--eff-accent-fill-hover); }
+.eff-fab:active { background: var(--eff-accent-fill-pressed); }
+.eff-fab:disabled { background: var(--eff-surface-disabled); color: var(--eff-text-disabled); box-shadow: none; cursor: not-allowed; }
+.eff-fab--pinned { position: absolute; right: var(--eff-spacing-24); bottom: var(--eff-spacing-24); }

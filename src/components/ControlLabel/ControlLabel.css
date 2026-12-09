@@ -1,0 +1,11 @@
+.eff-control-label { display: inline-flex; align-items: center; gap: var(--eff-spacing-4); color: var(--eff-text-primary); }
+.eff-control-label--medium { font: var(--eff-text-style-body-medium); }
+.eff-control-label--small { font: var(--eff-text-style-body-small); }
+.eff-control-label--xsmall { font: var(--eff-text-style-caption); }
+.eff-control-label--bold label { font-weight: var(--eff-font-weight-semibold); }
+.eff-control-label--grey { color: var(--eff-text-secondary); }
+.eff-control-label--inversed { color: var(--eff-text-inverse); }
+.eff-control-label--disabled { color: var(--eff-text-disabled); }
+.eff-control-label__req { color: var(--eff-text-danger); }
+.eff-control-label__info { display: inline-flex; padding: 1px; border: 0; border-radius: 50%; background: none; color: var(--eff-icon-secondary); cursor: help; }
+.eff-control-label--inversed .eff-control-label__info { color: var(--eff-icon-inverse); }

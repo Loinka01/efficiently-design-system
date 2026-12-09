@@ -8,7 +8,7 @@ Design tokens and React components for the **efficiently** design system, synced
 | Figma variables export | `figma/variables.json` |
 | Tokens (W3C DTCG) | `tokens/*.json`: primitives, color.light / color.dark, dimension, typography, text-styles, elevation |
 | Built tokens (Style Dictionary 5) | `build/css/tokens.css` (`:root`), `build/css/tokens.dark.css` (`[data-theme="dark"]`), `build/js`, `build/json` |
-| Components | `src/components`: Button, Input, Select, Text area, Checkbox, Radio, Toggle, Label, Counter label, Pill, Avatar, Tooltip, Dialog, Tabs, Snackbar, Search field, Breadcrumbs, Link, Card, Skeleton, Dropdown Menu, Blankslate, Nav list, Button - Icon, Button - Toggle, Button - Group, Input Number, Stepper, Slider, Header, Sidebar, Fly-In, Data table, Pagination, Progress Bar, Spinner |
+| Components | `src/components`: Button, Input, Select, Text area, Checkbox, Radio, Toggle, Label, Counter label, Pill, Avatar, Tooltip, Dialog, Tabs, Snackbar, Search field, Breadcrumbs, Link, Card, Skeleton, Dropdown Menu, Blankslate, Nav list, Button - Icon, Button - Toggle, Button - Group, Input Number, Stepper, Slider, Header, Sidebar, Fly-In, Data table, Confirmation Dialog, Note, Tips, Thumbnail, Wizard, Control Label, Button - Floating, Pagination, Progress Bar, Spinner |
 | Docs | Storybook: https://loinka01.github.io/efficiently-design-system/ (deployed from `main`), locally `npm run storybook` |
 
 ## Use
@@ -74,5 +74,12 @@ Components use semantic tokens only. Exceptions are the contrast fixes marked in
 | `Sidebar` | Components → Sidebar | Theme, Paddings |
 | `FlyIn` | Components → Fly-In (Right Fly-in) | Title, Close, Footer |
 | `DataTable` | Components → Data table (Table cell) | Type, State; sort, selection |
+| `ConfirmDialog` | Components → Confirmation Dialog | Header, Icon, 2nd/3rd button, Checkbox Action |
+| `Note` | Components → Note | Text; tone, title |
+| `Tip` | Components → Tips | Label, Value, Reset, Size, Disabled |
+| `Thumbnail` | Components → Thumbnail | Type, Size |
+| `Wizard` | Components → Wizard (Step, Indicator) | State, Label, Description |
+| `ControlLabel` | Components → Control Label | Size, Color, Bold, Disabled, Info Icon |
+| `FloatingButton` | Components → Button - Floating | Size, Hovered, Disabled |
 
 Each component page in Figma has a spec (12 blocks: usage, anatomy, properties, states, tokens, a11y, themes, changelog).
