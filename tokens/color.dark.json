@@ -103,7 +103,7 @@
       "$type": "color"
     },
     "danger": {
-      "$value": "{color.red.400}",
+      "$value": "{color.red.200}",
       "$type": "color"
     },
     "success": {
@@ -144,6 +144,14 @@
     },
     "mention": {
       "$value": "{color.blue.300}",
+      "$type": "color"
+    },
+    "link-on-inverse": {
+      "$value": "{color.blue.600}",
+      "$type": "color"
+    },
+    "on-avatar-user": {
+      "$value": "{color.black.500}",
       "$type": "color"
     }
   },
@@ -266,7 +274,7 @@
   "status": {
     "danger": {
       "fill": {
-        "$value": "{color.vivid-red.600}",
+        "$value": "{color.vivid-red.700}",
         "$type": "color"
       },
       "subtle": {
@@ -275,6 +283,10 @@
       },
       "on-subtle": {
         "$value": "{color.red.200}",
+        "$type": "color"
+      },
+      "on-fill": {
+        "$value": "{color.white.0}",
         "$type": "color"
       }
     },
@@ -290,6 +302,10 @@
       "on-subtle": {
         "$value": "{color.vivid-orange.300}",
         "$type": "color"
+      },
+      "on-fill": {
+        "$value": "{color.black.1000}",
+        "$type": "color"
       }
     },
     "success": {
@@ -303,6 +319,10 @@
       },
       "on-subtle": {
         "$value": "{color.vivid-green.400}",
+        "$type": "color"
+      },
+      "on-fill": {
+        "$value": "{color.black.1000}",
         "$type": "color"
       }
     },
@@ -318,6 +338,10 @@
       "on-subtle": {
         "$value": "{color.vivid-purple.300}",
         "$type": "color"
+      },
+      "on-fill": {
+        "$value": "{color.black.1000}",
+        "$type": "color"
       }
     },
     "highlight": {
@@ -331,6 +355,10 @@
       },
       "on-subtle": {
         "$value": "{color.yellow.300}",
+        "$type": "color"
+      },
+      "on-fill": {
+        "$value": "{color.black.1000}",
         "$type": "color"
       }
     },
@@ -346,6 +374,10 @@
       "on-subtle": {
         "$value": "{color.pink.200}",
         "$type": "color"
+      },
+      "on-fill": {
+        "$value": "{color.black.1000}",
+        "$type": "color"
       }
     },
     "neutral": {
@@ -359,6 +391,10 @@
       },
       "on-subtle": {
         "$value": "{color.black.50}",
+        "$type": "color"
+      },
+      "on-fill": {
+        "$value": "{color.white.0}",
         "$type": "color"
       }
     },
@@ -389,7 +425,7 @@
       "$type": "color"
     },
     "label": {
-      "$value": "{color.black.100}",
+      "$value": "{color.black.50}",
       "$type": "color"
     },
     "value": {

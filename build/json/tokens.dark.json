@@ -537,7 +537,7 @@
     "inverse": "#222426",
     "on-accent": "#ffffff",
     "link": "#5ca1f1",
-    "danger": "#e98686",
+    "danger": "#f3baba",
     "success": "#28ff9e",
     "warning": "#fbbb84",
     "on-chrome": "#f9f9f9",
@@ -547,7 +547,9 @@
     "on-placeholder": "#222426",
     "hint": "#babbbc",
     "muted": "#828282",
-    "mention": "#5ca1f1"
+    "mention": "#5ca1f1",
+    "link-on-inverse": "#0a69d5",
+    "on-avatar-user": "#222426"
   },
   "icon": {
     "primary": "#f9f9f9",
@@ -586,39 +588,46 @@
   },
   "status": {
     "danger": {
-      "fill": "#e54a4d",
+      "fill": "#d41e21",
       "subtle": "#602c2c",
-      "on-subtle": "#f3baba"
+      "on-subtle": "#f3baba",
+      "on-fill": "#ffffff"
     },
     "warning": {
       "fill": "#f99e4e",
       "subtle": "#3f1f02",
-      "on-subtle": "#fcd4b0"
+      "on-subtle": "#fcd4b0",
+      "on-fill": "#000000"
     },
     "success": {
       "fill": "#00d977",
       "subtle": "#003c21",
-      "on-subtle": "#6affbc"
+      "on-subtle": "#6affbc",
+      "on-fill": "#000000"
     },
     "info": {
       "fill": "#8487f4",
       "subtle": "#0f1041",
-      "on-subtle": "#c0c1f1"
+      "on-subtle": "#c0c1f1",
+      "on-fill": "#000000"
     },
     "highlight": {
       "fill": "#ffce3c",
       "subtle": "#605b2c",
-      "on-subtle": "#ede59a"
+      "on-subtle": "#ede59a",
+      "on-fill": "#000000"
     },
     "bidding": {
       "fill": "#e468a4",
       "subtle": "#602c45",
-      "on-subtle": "#f3bad5"
+      "on-subtle": "#f3bad5",
+      "on-fill": "#000000"
     },
     "neutral": {
       "fill": "#6b6c6e",
       "subtle": "#383b3f",
-      "on-subtle": "#babbbc"
+      "on-subtle": "#babbbc",
+      "on-fill": "#ffffff"
     },
     "unread": "#e46868",
     "online": "#6ecf5f"
@@ -628,7 +637,7 @@
     "bg-hover": "#6b6c6e",
     "bg-disabled": "#2e3033",
     "border-hover": "#6b6c6e",
-    "label": "#999a9b",
+    "label": "#babbbc",
     "value": "#f9f9f9",
     "placeholder": "#6b6c6e"
   },

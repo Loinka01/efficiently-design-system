@@ -25,6 +25,5 @@
 .eff-field--disabled .eff-field__label, .eff-field--disabled .eff-field__control, .eff-field--disabled .eff-field__suffix { color: var(--eff-text-disabled); cursor: not-allowed; }
 .eff-field--disabled .eff-field__icon { color: var(--eff-icon-disabled); }
 
-/* Contrast fixes (WCAG 1.4.3). Figma tokens to update: Dark form/label on form/bg = 3.2:1; Dark text/danger on status/danger/subtle = 4.3:1. */
-[data-theme='dark'] .eff-field__label, [data-theme='dark'] .eff-textarea__label { color: var(--eff-text-secondary); }
+/* Error label: status/danger/on-subtle sits on the danger-subtle field fill. */
 .eff-field--error .eff-field__label, .eff-field--error .eff-textarea__label, [data-theme='dark'] .eff-field--error .eff-field__label { color: var(--eff-status-danger-on-subtle); }

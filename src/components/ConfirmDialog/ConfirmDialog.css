@@ -8,6 +8,5 @@
 .eff-confirm__icon--default { color: var(--eff-icon-accent); }
 .eff-confirm__message { padding-top: 2px; font: var(--eff-text-style-body-medium); }
 .eff-confirm__footer { display: flex; justify-content: flex-end; gap: var(--eff-spacing-12); }
-.eff-button.eff-confirm__danger { background: var(--eff-status-danger-fill); color: var(--eff-text-on-accent); }
+.eff-button.eff-confirm__danger { background: var(--eff-status-danger-fill); color: var(--eff-status-danger-on-fill); }
 .eff-button.eff-confirm__danger:hover { background: var(--eff-color-vivid-red-700); filter: brightness(.92); }
-[data-theme='dark'] .eff-button.eff-confirm__danger { background: var(--eff-color-vivid-red-700); }

@@ -19,17 +19,14 @@
 
 .eff-count { display: inline-flex; align-items: center; justify-content: center; min-width: 16px; height: 16px; padding: 0 var(--eff-spacing-4); box-sizing: border-box; border-radius: 8px; font: var(--eff-text-style-label-small); color: var(--eff-text-on-accent); }
 .eff-count--accent { background: var(--eff-accent-fill); }
-.eff-count--danger { background: var(--eff-status-danger-fill); }
+.eff-count--danger { background: var(--eff-status-danger-fill); color: var(--eff-status-danger-on-fill); }
 .eff-count--neutral { background: var(--eff-status-neutral-subtle); color: var(--eff-status-neutral-on-subtle); }
 
-/* Contrast fixes (WCAG 1.4.3, 10px text needs 4.5:1). Figma puts text/on-accent (white) on every fill and it fails on most of them,
-   e.g. highlight 1.5:1, warning 2.7:1, success 2.9:1. Text color is picked per fill until the Figma tokens get on-fill pairs. */
-.eff-badge--filled { color: var(--eff-color-black-1000); }
-.eff-badge--filled.eff-badge--danger, .eff-badge--filled.eff-badge--info { color: var(--eff-text-on-accent); }
-[data-theme='dark'] .eff-badge--filled.eff-badge--info { color: var(--eff-color-black-1000); }
-[data-theme='dark'] .eff-badge--filled.eff-badge--neutral { color: var(--eff-text-on-accent); }
-[data-theme='dark'] .eff-badge--filled.eff-badge--danger, [data-theme='dark'] .eff-count--danger { background: var(--eff-color-vivid-red-700); }
-.eff-badge--subtle.eff-badge--highlight { color: var(--eff-color-yellow-900); }
-.eff-badge--subtle.eff-badge--info { color: var(--eff-color-vivid-purple-700); }
-[data-theme='dark'] .eff-badge--subtle.eff-badge--highlight { color: var(--eff-status-highlight-on-subtle); }
-[data-theme='dark'] .eff-badge--subtle.eff-badge--info { color: var(--eff-status-info-on-subtle); }
+/* Text on status fills: status/<name>/on-fill tokens (Figma v0.14.0) keep 4.5:1 in both themes. */
+.eff-badge--filled.eff-badge--danger { color: var(--eff-status-danger-on-fill); }
+.eff-badge--filled.eff-badge--warning { color: var(--eff-status-warning-on-fill); }
+.eff-badge--filled.eff-badge--highlight { color: var(--eff-status-highlight-on-fill); }
+.eff-badge--filled.eff-badge--info { color: var(--eff-status-info-on-fill); }
+.eff-badge--filled.eff-badge--success { color: var(--eff-status-success-on-fill); }
+.eff-badge--filled.eff-badge--bidding { color: var(--eff-status-bidding-on-fill); }
+.eff-badge--filled.eff-badge--neutral { color: var(--eff-status-neutral-on-fill); }

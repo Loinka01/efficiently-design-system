@@ -145,6 +145,14 @@
     "mention": {
       "$value": "{color.blue.500}",
       "$type": "color"
+    },
+    "link-on-inverse": {
+      "$value": "{color.blue.300}",
+      "$type": "color"
+    },
+    "on-avatar-user": {
+      "$value": "{color.black.500}",
+      "$type": "color"
     }
   },
   "icon": {
@@ -276,6 +284,10 @@
       "on-subtle": {
         "$value": "{color.vivid-red.700}",
         "$type": "color"
+      },
+      "on-fill": {
+        "$value": "{color.white.0}",
+        "$type": "color"
       }
     },
     "warning": {
@@ -289,6 +301,10 @@
       },
       "on-subtle": {
         "$value": "{color.vivid-orange.700}",
+        "$type": "color"
+      },
+      "on-fill": {
+        "$value": "{color.black.1000}",
         "$type": "color"
       }
     },
@@ -304,6 +320,10 @@
       "on-subtle": {
         "$value": "{color.vivid-green.800}",
         "$type": "color"
+      },
+      "on-fill": {
+        "$value": "{color.black.1000}",
+        "$type": "color"
       }
     },
     "info": {
@@ -316,7 +336,11 @@
         "$type": "color"
       },
       "on-subtle": {
-        "$value": "{color.vivid-purple.600}",
+        "$value": "{color.vivid-purple.700}",
+        "$type": "color"
+      },
+      "on-fill": {
+        "$value": "{color.white.0}",
         "$type": "color"
       }
     },
@@ -330,7 +354,11 @@
         "$type": "color"
       },
       "on-subtle": {
-        "$value": "{color.yellow.800}",
+        "$value": "{color.yellow.900}",
+        "$type": "color"
+      },
+      "on-fill": {
+        "$value": "{color.black.1000}",
         "$type": "color"
       }
     },
@@ -346,6 +374,10 @@
       "on-subtle": {
         "$value": "{color.pink.700}",
         "$type": "color"
+      },
+      "on-fill": {
+        "$value": "{color.black.1000}",
+        "$type": "color"
       }
     },
     "neutral": {
@@ -359,6 +391,10 @@
       },
       "on-subtle": {
         "$value": "{color.white.900}",
+        "$type": "color"
+      },
+      "on-fill": {
+        "$value": "{color.black.1000}",
         "$type": "color"
       }
     },
