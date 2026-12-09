@@ -1,0 +1,35 @@
+.eff-badge { display: inline-flex; align-items: center; gap: var(--eff-spacing-4); height: 20px; padding: 0 var(--eff-spacing-6); border-radius: var(--eff-radius-sm); font: var(--eff-text-style-label-small); white-space: nowrap; box-sizing: border-box; }
+.eff-badge--dot { padding: 0; color: var(--eff-text-secondary); }
+.eff-badge__dot { width: 8px; height: 8px; border-radius: 50%; }
+/* status x variant */
+.eff-badge--subtle.eff-badge--danger { background: var(--eff-status-danger-subtle); color: var(--eff-status-danger-on-subtle); }
+.eff-badge--subtle.eff-badge--warning { background: var(--eff-status-warning-subtle); color: var(--eff-status-warning-on-subtle); }
+.eff-badge--subtle.eff-badge--highlight { background: var(--eff-status-highlight-subtle); color: var(--eff-status-highlight-on-subtle); }
+.eff-badge--subtle.eff-badge--info { background: var(--eff-status-info-subtle); color: var(--eff-status-info-on-subtle); }
+.eff-badge--subtle.eff-badge--success { background: var(--eff-status-success-subtle); color: var(--eff-status-success-on-subtle); }
+.eff-badge--subtle.eff-badge--bidding { background: var(--eff-status-bidding-subtle); color: var(--eff-status-bidding-on-subtle); }
+.eff-badge--subtle.eff-badge--neutral { background: var(--eff-status-neutral-subtle); color: var(--eff-status-neutral-on-subtle); }
+.eff-badge--filled.eff-badge--danger, .eff-badge--dot.eff-badge--danger .eff-badge__dot { background: var(--eff-status-danger-fill); }
+.eff-badge--filled.eff-badge--warning, .eff-badge--dot.eff-badge--warning .eff-badge__dot { background: var(--eff-status-warning-fill); }
+.eff-badge--filled.eff-badge--highlight, .eff-badge--dot.eff-badge--highlight .eff-badge__dot { background: var(--eff-status-highlight-fill); }
+.eff-badge--filled.eff-badge--info, .eff-badge--dot.eff-badge--info .eff-badge__dot { background: var(--eff-status-info-fill); }
+.eff-badge--filled.eff-badge--success, .eff-badge--dot.eff-badge--success .eff-badge__dot { background: var(--eff-status-success-fill); }
+.eff-badge--filled.eff-badge--bidding, .eff-badge--dot.eff-badge--bidding .eff-badge__dot { background: var(--eff-status-bidding-fill); }
+.eff-badge--filled.eff-badge--neutral, .eff-badge--dot.eff-badge--neutral .eff-badge__dot { background: var(--eff-status-neutral-fill); }
+
+.eff-count { display: inline-flex; align-items: center; justify-content: center; min-width: 16px; height: 16px; padding: 0 var(--eff-spacing-4); box-sizing: border-box; border-radius: 8px; font: var(--eff-text-style-label-small); color: var(--eff-text-on-accent); }
+.eff-count--accent { background: var(--eff-accent-fill); }
+.eff-count--danger { background: var(--eff-status-danger-fill); }
+.eff-count--neutral { background: var(--eff-status-neutral-subtle); color: var(--eff-status-neutral-on-subtle); }
+
+/* Contrast fixes (WCAG 1.4.3, 10px text needs 4.5:1). Figma puts text/on-accent (white) on every fill and it fails on most of them,
+   e.g. highlight 1.5:1, warning 2.7:1, success 2.9:1. Text color is picked per fill until the Figma tokens get on-fill pairs. */
+.eff-badge--filled { color: var(--eff-color-black-1000); }
+.eff-badge--filled.eff-badge--danger, .eff-badge--filled.eff-badge--info { color: var(--eff-text-on-accent); }
+[data-theme='dark'] .eff-badge--filled.eff-badge--info { color: var(--eff-color-black-1000); }
+[data-theme='dark'] .eff-badge--filled.eff-badge--neutral { color: var(--eff-text-on-accent); }
+[data-theme='dark'] .eff-badge--filled.eff-badge--danger, [data-theme='dark'] .eff-count--danger { background: var(--eff-color-vivid-red-700); }
+.eff-badge--subtle.eff-badge--highlight { color: var(--eff-color-yellow-900); }
+.eff-badge--subtle.eff-badge--info { color: var(--eff-color-vivid-purple-700); }
+[data-theme='dark'] .eff-badge--subtle.eff-badge--highlight { color: var(--eff-status-highlight-on-subtle); }
+[data-theme='dark'] .eff-badge--subtle.eff-badge--info { color: var(--eff-status-info-on-subtle); }

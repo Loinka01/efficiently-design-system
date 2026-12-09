@@ -8,7 +8,7 @@ Design tokens and React components for the **efficiently** design system, synced
 | Figma variables export | `figma/variables.json` |
 | Tokens (W3C DTCG) | `tokens/*.json`: primitives, color.light / color.dark, dimension, typography, text-styles, elevation |
 | Built tokens (Style Dictionary 5) | `build/css/tokens.css` (`:root`), `build/css/tokens.dark.css` (`[data-theme="dark"]`), `build/js`, `build/json` |
-| Components | `src/components`: Button - Action, Pagination, Progress Bar, Spinner |
+| Components | `src/components`: Button, Input, Select, Text area, Checkbox, Radio, Toggle, Label, Counter label, Pill, Avatar, Tooltip, Dialog, Tabs, Pagination, Progress Bar, Spinner |
 | Docs | Storybook: https://loinka01.github.io/efficiently-design-system/ (deployed from `main`), locally `npm run storybook` |
 
 ## Use
@@ -26,7 +26,7 @@ Switch theme with `data-theme="dark"` on `<html>` or any container. Light/Dark m
 
 Figma variable path → CSS variable with the `eff` prefix: `text/primary` → `--eff-text-primary`, `color/blue/500` → `--eff-color-blue-500`,
 `spacing/16` → `--eff-spacing-16`, text style `Label/Large` → `--eff-text-style-label-large` (font shorthand), effect `Elevation/Card` → `--eff-elevation-card`.
-Components use semantic tokens only.
+Components use semantic tokens only. Exceptions are the contrast fixes marked in `field.css` and `Badge.css`, where the Figma token pair fails WCAG 1.4.3 (to be fixed in Figma).
 
 ## Scripts
 
@@ -42,5 +42,18 @@ Components use semantic tokens only.
 | `Pagination` | Components → Pagination (Shared) | Version V1, Page Selected, Go To Page |
 | `ProgressBar` | Components → Progress Bar (Shared) | Percent, State |
 | `Spinner` | Components → Spinner (Shared) | Color, Angle (animation) |
+| `TextField` | Components → Input | Size, State, Label, Value, Suffix, Helper, Right icon |
+| `Select` | Components → Input: Select | Size, State, Label, Value, Helper |
+| `Textarea` | Components → Text area | State, Label, Counter |
+| `Checkbox` | Components → Checkbox & Radio Buttons | Value (Off/On/Indeterminate), State, Label |
+| `Radio`, `RadioGroup` | Components → Checkbox & Radio Buttons (Shared Radio Button) | Checked, Disabled |
+| `Toggle` | Components → Slide Toggle | Size, Value, State, Label |
+| `StatusBadge` | Components → Label (Status badge) | Status, Style (Subtle/Filled/Dot) |
+| `CountBadge` | Components → Counter label | Tone |
+| `Pill` | Components → Pill | Shape, Selected, State, Check, Remove |
+| `Avatar`, `AvatarGroup` | Components → Avatar | Type, Size |
+| `Tooltip` | Components → Tooltip | Arrow |
+| `Dialog` | Components → Dialog | Size, Subtitle, Close, Footer |
+| `Tabs` | Components → Tabs | Style (Underline/Segmented), Selected, State |
 
 Each component page in Figma has a spec (12 blocks: usage, anatomy, properties, states, tokens, a11y, themes, changelog).
