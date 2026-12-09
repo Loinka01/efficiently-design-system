@@ -1,0 +1,8 @@
+@import '../../build/css/tokens.css';
+@import '../../build/css/tokens.dark.css';
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+body { margin: 0; font: var(--eff-text-style-body-medium); color: var(--eff-text-primary); background: var(--eff-bg-page); }
+:focus-visible { outline: var(--eff-border-width-focus) solid var(--eff-border-focus); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
+.eff-visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

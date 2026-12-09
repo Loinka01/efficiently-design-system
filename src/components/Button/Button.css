@@ -1,0 +1,18 @@
+.eff-button { display: inline-flex; align-items: center; justify-content: center; gap: var(--eff-spacing-8); border: var(--eff-border-width-default) solid transparent; border-radius: var(--eff-radius-sm); font: var(--eff-text-style-label-large); cursor: pointer; white-space: nowrap; transition: background-color var(--eff-motion-duration-fast) var(--eff-motion-easing-standard); }
+.eff-button--large { height: var(--eff-size-control-lg); padding: 0 var(--eff-spacing-16); }
+.eff-button--medium { height: var(--eff-size-control-md); padding: 0 var(--eff-spacing-12); }
+.eff-button--small { height: var(--eff-size-control-sm); padding: 0 var(--eff-spacing-8); font: var(--eff-text-style-label-medium); }
+.eff-button--xsmall { height: var(--eff-size-control-xs); padding: 0 var(--eff-spacing-4); font: var(--eff-text-style-label-small); gap: var(--eff-spacing-4); }
+.eff-button--primary { background: var(--eff-accent-fill); color: var(--eff-text-on-accent); font-weight: 700; }
+.eff-button--primary:hover { background: var(--eff-accent-fill-hover); }
+.eff-button--secondary { background: var(--eff-surface-default); color: var(--eff-text-primary); border-color: var(--eff-border-control); }
+.eff-button--secondary:hover { background: var(--eff-state-hover); }
+.eff-button--dark { background: var(--eff-neutral-fill); color: var(--eff-neutral-on-fill); }
+.eff-button--dark:hover { background: var(--eff-neutral-fill-hover); }
+.eff-button--ghost { background: transparent; color: var(--eff-text-primary); }
+.eff-button--ghost:hover { background: var(--eff-state-hover); }
+.eff-button--outline { background: transparent; color: var(--eff-text-link); border-color: var(--eff-border-accent); }
+.eff-button--outline:hover { background: var(--eff-accent-subtle); }
+.eff-button:focus-visible { outline: var(--eff-border-width-focus) solid var(--eff-border-focus); outline-offset: 1px; }
+.eff-button:disabled { background: var(--eff-surface-disabled); color: var(--eff-text-disabled); border-color: transparent; cursor: not-allowed; }
+.eff-button__icon { display: inline-flex; width: var(--eff-size-icon-md); height: var(--eff-size-icon-md); }

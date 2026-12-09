@@ -1,0 +1,5 @@
+.eff-spinner { display: inline-block; border-radius: 50%; border: 3px solid var(--eff-spinner-track, var(--eff-border-subtle)); border-top-color: var(--eff-spinner-color); animation: eff-spin var(--eff-motion-duration-spinner) linear infinite; }
+.eff-spinner--blue { --eff-spinner-color: var(--eff-accent-fill); }
+.eff-spinner--grey { --eff-spinner-color: var(--eff-icon-secondary); }
+.eff-spinner--white { --eff-spinner-color: var(--eff-color-white-0); --eff-spinner-track: var(--eff-color-white-alpha-16); }
+@keyframes eff-spin { to { transform: rotate(360deg); } }

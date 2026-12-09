@@ -1,0 +1,224 @@
+{
+  "text-style": {
+    "display": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Open Sans",
+        "fontWeight": 700,
+        "fontSize": "32px",
+        "lineHeight": "40px",
+        "letterSpacing": "0px"
+      }
+    },
+    "heading": {
+      "h1": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Open Sans",
+          "fontWeight": 700,
+          "fontSize": "24px",
+          "lineHeight": "36px",
+          "letterSpacing": "0px"
+        }
+      },
+      "h2": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Open Sans",
+          "fontWeight": 600,
+          "fontSize": "20px",
+          "lineHeight": "28px",
+          "letterSpacing": "0px"
+        }
+      },
+      "h3": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Open Sans",
+          "fontWeight": 600,
+          "fontSize": "16px",
+          "lineHeight": "24px",
+          "letterSpacing": "0px"
+        }
+      },
+      "h4": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Open Sans",
+          "fontWeight": 700,
+          "fontSize": "16px",
+          "lineHeight": "22px",
+          "letterSpacing": "0px"
+        }
+      },
+      "h5": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Open Sans",
+          "fontWeight": 700,
+          "fontSize": "14px",
+          "lineHeight": "20px",
+          "letterSpacing": "0px"
+        }
+      }
+    },
+    "body": {
+      "large": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Open Sans",
+          "fontWeight": 400,
+          "fontSize": "16px",
+          "lineHeight": "24px",
+          "letterSpacing": "0px"
+        }
+      },
+      "medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Open Sans",
+          "fontWeight": 400,
+          "fontSize": "14px",
+          "lineHeight": "20px",
+          "letterSpacing": "0px"
+        }
+      },
+      "small": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Open Sans",
+          "fontWeight": 400,
+          "fontSize": "12px",
+          "lineHeight": "16px",
+          "letterSpacing": "0px"
+        }
+      },
+      "role": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Open Sans",
+          "fontWeight": 400,
+          "fontSize": "13px",
+          "lineHeight": "18px",
+          "letterSpacing": "0px"
+        }
+      },
+      "small-italic": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Open Sans",
+          "fontWeight": 400,
+          "fontSize": "12px",
+          "lineHeight": "16px",
+          "letterSpacing": "0px",
+          "fontStyle": "italic"
+        }
+      }
+    },
+    "caption": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Open Sans",
+        "fontWeight": 400,
+        "fontSize": "11px",
+        "lineHeight": "16px",
+        "letterSpacing": "0px"
+      },
+      "strong": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Open Sans",
+          "fontWeight": 600,
+          "fontSize": "11px",
+          "lineHeight": "16px",
+          "letterSpacing": "0px"
+        }
+      },
+      "italic": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Open Sans",
+          "fontWeight": 400,
+          "fontSize": "11px",
+          "lineHeight": "16px",
+          "letterSpacing": "0px",
+          "fontStyle": "italic"
+        }
+      }
+    },
+    "label": {
+      "large": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Open Sans",
+          "fontWeight": 600,
+          "fontSize": "14px",
+          "lineHeight": "20px",
+          "letterSpacing": "0px"
+        }
+      },
+      "medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Open Sans",
+          "fontWeight": 600,
+          "fontSize": "12px",
+          "lineHeight": "16px",
+          "letterSpacing": "0px"
+        }
+      },
+      "small": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Open Sans",
+          "fontWeight": 600,
+          "fontSize": "10px",
+          "lineHeight": "14px",
+          "letterSpacing": "0px"
+        }
+      },
+      "medium-strong": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Open Sans",
+          "fontWeight": 700,
+          "fontSize": "12px",
+          "lineHeight": "16px",
+          "letterSpacing": "0px"
+        }
+      },
+      "tag": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Open Sans",
+          "fontWeight": 700,
+          "fontSize": "11px",
+          "lineHeight": "12px",
+          "letterSpacing": "0px"
+        }
+      },
+      "pill": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Open Sans",
+          "fontWeight": 700,
+          "fontSize": "9px",
+          "lineHeight": "12px",
+          "letterSpacing": "0px"
+        }
+      }
+    },
+    "title": {
+      "large": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Open Sans",
+          "fontWeight": 400,
+          "fontSize": "20px",
+          "lineHeight": "28px",
+          "letterSpacing": "0px"
+        }
+      }
+    }
+  }
+}

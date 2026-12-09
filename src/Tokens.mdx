@@ -1,0 +1,12 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Foundations/Tokens" />
+
+# Design tokens
+
+Tokens come from the Figma library **efficiently Design System** (Variables: Primitives, Color Light/Dark, Dimension, Typography; text and effect styles).
+
+- `npm run tokens` converts `figma/variables.json` → `tokens/*.json` (W3C DTCG) → `build/` with Style Dictionary.
+- CSS: `build/css/tokens.css` (`:root`, Light) and `build/css/tokens.dark.css` (`[data-theme="dark"]`, semantic colors only, referencing primitives).
+- Naming: Figma `text/primary` → `--eff-text-primary`; `color/black/500` → `--eff-color-black-500`; text style `Heading/H1` → `--eff-text-style-heading-h1` (font shorthand).
+- Use semantic tokens in components; primitives are for building semantic tokens only.

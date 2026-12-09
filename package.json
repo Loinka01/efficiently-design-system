@@ -1,0 +1,27 @@
+{
+  "name": "@efficiently/design-system",
+  "version": "0.11.0",
+  "private": true,
+  "description": "efficiently Design System: design tokens (Style Dictionary) and React components with Storybook, synced with the Figma library.",
+  "type": "module",
+  "scripts": {
+    "tokens": "node scripts/figma-to-tokens.mjs && node style-dictionary.config.mjs",
+    "build:tokens": "node style-dictionary.config.mjs",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build -o storybook-static",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@storybook/addon-docs": "^11.0.3",
+    "@storybook/react-vite": "^11.0.3",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "storybook": "^11.0.3",
+    "style-dictionary": "^5.8.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.2"
+  }
+}
