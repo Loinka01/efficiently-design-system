@@ -1,0 +1,7 @@
+.eff-tip { display: inline-flex; align-items: center; gap: var(--eff-spacing-2); padding: 2px var(--eff-spacing-4); border-radius: var(--eff-radius-xs); background: var(--eff-surface-chrome); color: var(--eff-text-on-chrome); font: var(--eff-text-style-caption); white-space: nowrap; }
+.eff-tip--large { padding: var(--eff-spacing-4) var(--eff-spacing-6); font: var(--eff-text-style-body-small); }
+.eff-tip__label { color: var(--eff-text-on-chrome-muted); }
+.eff-tip__reset { display: inline-flex; padding: 1px; margin-left: var(--eff-spacing-2); border: 0; border-radius: var(--eff-radius-xs); background: none; color: var(--eff-text-on-chrome-muted); cursor: pointer; }
+.eff-tip__reset:hover { color: var(--eff-text-on-chrome); background: var(--eff-surface-chrome-hover); }
+.eff-tip__reset:focus-visible { outline-color: var(--eff-text-on-chrome); }
+.eff-tip--disabled { opacity: .5; }

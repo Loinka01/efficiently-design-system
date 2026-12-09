@@ -1,0 +1,13 @@
+.eff-confirm { display: none; width: 396px; max-width: calc(100vw - 32px); box-sizing: border-box; padding: var(--eff-spacing-24); border: 0; border-radius: var(--eff-radius-md); background: var(--eff-surface-default); color: var(--eff-text-primary); box-shadow: var(--eff-elevation-modal); }
+.eff-confirm[open] { display: flex; flex-direction: column; gap: var(--eff-spacing-24); }
+.eff-confirm::backdrop { background: var(--eff-overlay-scrim); }
+.eff-confirm__title { margin: 0 0 calc(-1 * var(--eff-spacing-12)); font: var(--eff-text-style-heading-h3); }
+.eff-confirm__content { display: flex; gap: var(--eff-spacing-8); align-items: flex-start; }
+.eff-confirm__icon { flex: none; }
+.eff-confirm__icon--danger { color: var(--eff-icon-danger); }
+.eff-confirm__icon--default { color: var(--eff-icon-accent); }
+.eff-confirm__message { padding-top: 2px; font: var(--eff-text-style-body-medium); }
+.eff-confirm__footer { display: flex; justify-content: flex-end; gap: var(--eff-spacing-12); }
+.eff-button.eff-confirm__danger { background: var(--eff-status-danger-fill); color: var(--eff-text-on-accent); }
+.eff-button.eff-confirm__danger:hover { background: var(--eff-color-vivid-red-700); filter: brightness(.92); }
+[data-theme='dark'] .eff-button.eff-confirm__danger { background: var(--eff-color-vivid-red-700); }

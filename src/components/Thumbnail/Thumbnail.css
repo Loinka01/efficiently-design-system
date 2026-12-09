@@ -1,0 +1,11 @@
+.eff-thumb { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--eff-spacing-4); flex: none; box-sizing: border-box; padding: var(--eff-spacing-8); border-radius: var(--eff-radius-md); background: var(--eff-surface-sunken); box-shadow: inset 0 0 0 1px var(--eff-border-subtle); object-fit: cover; text-align: center; }
+.eff-thumb--small { width: 44px; height: 44px; padding: 0; border-radius: var(--eff-radius-sm); }
+.eff-thumb--medium { width: 120px; height: 120px; }
+.eff-thumb--large { width: 200px; height: 200px; }
+img.eff-thumb { padding: 0; background: var(--eff-surface-default); border: 1px solid var(--eff-border-subtle); }
+.eff-thumb__icon { color: var(--eff-icon-disabled); }
+.eff-thumb__caption { font: var(--eff-text-style-body-small); color: var(--eff-text-tertiary); }
+.eff-thumb--unavailable .eff-thumb__icon { color: var(--eff-icon-danger); }
+.eff-thumb--unavailable .eff-thumb__caption { color: var(--eff-text-danger); }
+.eff-thumb--loading { background: var(--eff-state-hover); animation: eff-skeleton-pulse 1.4s var(--eff-motion-easing-standard) infinite; }
+@keyframes eff-skeleton-pulse { 50% { opacity: .5; } }
