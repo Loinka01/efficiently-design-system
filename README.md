@@ -1,7 +1,7 @@
 # efficiently Design System
 
 Design tokens and React components for the **efficiently** design system, synced with the Figma library
-[efficiently Design System](https://www.figma.com/design/YgpJGfmvmgaCQTvgkOYha9) (v0.11.0).
+[efficiently Design System](https://www.figma.com/design/YgpJGfmvmgaCQTvgkOYha9) (v0.15.0).
 
 | Layer | Where |
 | --- | --- |
